@@ -1,0 +1,9 @@
+
+[demo]
+url = "https://parabank.parasoft.com/parabank/"
+
+[development]
+url = "https://parabank.parasoft.com/parabank/"
+
+[staging]
+url = "https://parabank.parasoft.com/parabank/"

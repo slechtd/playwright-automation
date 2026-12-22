@@ -1,0 +1,13 @@
+[execution]
+environment = "demo"
+browser = "chromium"
+headed = true
+slow_motion_ms = 500
+workers = 1
+
+[tests]
+preflight = "tests/test_preflight.py"
+
+include = [
+    "tests/test_preflight.py",
+]

@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "playwright-automation"
+version = "0.1.0"
+description = "A modular web test automation framework built with Python and Playwright."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "playwright",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-playwright",
+    "pytest-xdist",
+    "allure-pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+strict_markers = true
+markers = [
+    "preflight: application availability and homepage health check",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/automation"]
+
+[project.scripts]
+automation = "automation.cli:main"
