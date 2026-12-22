@@ -2,6 +2,8 @@
 
 A modular, cross-browser web test automation framework built with Python, Playwright and pytest. Designed to demonstrate modern QA automation practices, from maintainable test architecture and reliable browser testing to CI/CD integration, cloud execution and test reporting. The project serves both as a practical automation solution and a hands-on exploration of building production-oriented test infrastructure.
 
+The framework uses [Harbourfield Bank](https://github.com/slechtd/harbourfield-bank), a custom, frontend-only banking application, as its **System Under Test (SUT)**. This provides a controlled and predictable environment for developing, executing and demonstrating end-to-end browser automation tests.
+
 # Development Environment
 
 ## Tech Stack
@@ -60,7 +62,7 @@ Select the project virtual environment as the Python interpreter:
 Run the framework using the CLI:
 
 ```bash
-uv run automation --run-config default.toml --environment demo
+uv run automation --run-config default.toml --environment development
 ```
 
 - `--run-config`: Selects a test run config from `config/runs/`.

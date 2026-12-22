@@ -8,4 +8,4 @@ class HomePage:
         self.page = page
 
         # Locators
-        self.logout_link = page.get_by_role("link", name="Log Out")
+        self.logout_link = page.get_by_role("button", name="Log Out")

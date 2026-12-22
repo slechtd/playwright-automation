@@ -1,6 +1,7 @@
 {
     "authentication": {
-        "invalid_credentials": "The username and password could not be verified.",
-        "incomplete_credentials": "Please enter a username and password."
+        "invalid_credentials": "Username or password is incorrect.",
+        "missing_username": "Enter your username.",
+        "missing_password": "Enter your password."
     }
 }

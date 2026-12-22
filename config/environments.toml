@@ -1,9 +1,6 @@
 
-[demo]
-url = "https://parabank.parasoft.com/parabank/"
-
 [development]
-url = "https://parabank.parasoft.com/parabank/"
+url = "https://slechtd.github.io/harbourfield-bank/"
 
-[staging]
-url = "https://parabank.parasoft.com/parabank/"
+[local]
+url = "http://localhost:8000/"

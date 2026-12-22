@@ -10,7 +10,7 @@ from automation.pages.login_page import LoginPage
 
 
 """
-Login functionality tests for the ParaBank application.
+Login functionality tests for the Harbourfield Bank application.
 
 Verifies successful and unsuccessful authentication scenarios using
 data-driven test cases loaded from JSON files.
@@ -44,7 +44,7 @@ def test_successful_login(page: Page, scenario: dict) -> None:
     login_page = LoginPage(page)
     home_page = HomePage(page)
 
-    page.goto("/")
+    page.goto(".")
 
     login_page.login(
         username=scenario["username"],
@@ -67,7 +67,7 @@ def test_failed_login(
     login_page = LoginPage(page)
     home_page = HomePage(page)
 
-    page.goto("/")
+    page.goto(".")
 
     login_page.login(
         username=scenario["username"],
@@ -77,5 +77,25 @@ def test_failed_login(
     expect(home_page.logout_link).not_to_be_visible()
     expect(login_page.login_button).to_be_visible()
 
-    expected_error = expected_messages["authentication"][scenario["category"]]
-    expect(login_page.error_message).to_have_text(expected_error)
+    if scenario["category"] == "invalid_credentials":
+        expected_error = expected_messages["authentication"]["invalid_credentials"]
+        expect(login_page.form_error).to_have_text(expected_error)
+
+    elif scenario["category"] == "missing_username":
+        expected_error = expected_messages["authentication"]["missing_username"]
+        expect(login_page.username_error).to_have_text(expected_error)
+
+    elif scenario["category"] == "missing_password":
+        expected_error = expected_messages["authentication"]["missing_password"]
+        expect(login_page.password_error).to_have_text(expected_error)
+
+    elif scenario["category"] == "missing_both":
+        expect(login_page.username_error).to_have_text(
+            expected_messages["authentication"]["missing_username"]
+        )
+        expect(login_page.password_error).to_have_text(
+            expected_messages["authentication"]["missing_password"]
+        )
+
+    else:
+        raise ValueError(f"Unknown login scenario category: {scenario['category']}")

@@ -3,12 +3,12 @@
         "id": "invalid_username",
         "category": "invalid_credentials",
         "username": "nonexistent_user",
-        "password": "demo"
+        "password": "Password123!"
     },
     {
         "id": "invalid_password",
         "category": "invalid_credentials",
-        "username": "john",
+        "username": "bob",
         "password": "wrong_password"
     },
     {
@@ -19,19 +19,19 @@
     },
     {
         "id": "missing_username",
-        "category": "incomplete_credentials",
+        "category": "missing_username",
         "username": "",
-        "password": "demo"
+        "password": "Password123!"
     },
     {
         "id": "missing_password",
-        "category": "incomplete_credentials",
-        "username": "john",
+        "category": "missing_password",
+        "username": "bob",
         "password": ""
     },
     {
         "id": "missing_both",
-        "category": "incomplete_credentials",
+        "category": "missing_both",
         "username": "",
         "password": ""
     }
