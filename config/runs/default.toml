@@ -1,5 +1,4 @@
 [execution]
-environment = "demo"
 browser = "chromium"
 headed = true
 slow_motion_ms = 500

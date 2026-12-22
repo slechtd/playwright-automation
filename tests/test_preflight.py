@@ -12,7 +12,3 @@ def test_preflight(page: Page) -> None:
     expect(
         page.get_by_text("Experience the difference", exact=True)
     ).to_be_visible()
-
-
-# uv run automation --run-config default.toml --environment demo
-# uv run playwright codegen https://parabank.parasoft.com/parabank/

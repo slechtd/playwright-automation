@@ -34,3 +34,7 @@ blob-report/
 playwright/.cache/
 artifacts/
 pytestdebug.log
+
+# Local project export
+export_project.py
+project_export.txt
