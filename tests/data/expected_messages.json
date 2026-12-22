@@ -1,0 +1,6 @@
+{
+    "authentication": {
+        "invalid_credentials": "The username and password could not be verified.",
+        "incomplete_credentials": "Please enter a username and password."
+    }
+}

@@ -1,0 +1,38 @@
+[
+    {
+        "id": "invalid_username",
+        "category": "invalid_credentials",
+        "username": "nonexistent_user",
+        "password": "demo"
+    },
+    {
+        "id": "invalid_password",
+        "category": "invalid_credentials",
+        "username": "john",
+        "password": "wrong_password"
+    },
+    {
+        "id": "invalid_both",
+        "category": "invalid_credentials",
+        "username": "nonexistent_user",
+        "password": "wrong_password"
+    },
+    {
+        "id": "missing_username",
+        "category": "incomplete_credentials",
+        "username": "",
+        "password": "demo"
+    },
+    {
+        "id": "missing_password",
+        "category": "incomplete_credentials",
+        "username": "john",
+        "password": ""
+    },
+    {
+        "id": "missing_both",
+        "category": "incomplete_credentials",
+        "username": "",
+        "password": ""
+    }
+]

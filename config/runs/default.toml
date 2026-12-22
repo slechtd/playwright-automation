@@ -8,5 +8,5 @@ workers = 1
 preflight = "tests/test_preflight.py"
 
 include = [
-    "tests/test_preflight.py",
+    "tests/test_login.py",
 ]
