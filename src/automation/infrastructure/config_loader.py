@@ -101,6 +101,21 @@ class ConfigLoader:
         base_url: str,
     ) -> None:
         """Validate environment, browser, execution settings and test selection."""
+
+        required_settings = {
+            "browser",
+            "headed",
+            "slow_motion_ms",
+            "workers",
+        }
+
+        missing_settings = required_settings - execution.keys()
+
+        if missing_settings:
+            raise ConfigurationError(
+                f"Missing required execution settings: {', '.join(sorted(missing_settings))}"
+            )
+
         parsed_url = urlsplit(base_url)
 
         if parsed_url.scheme not in {"http", "https"} or not parsed_url.netloc:

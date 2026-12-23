@@ -198,6 +198,16 @@ uv run automation --run-config default.toml --environment development
 
 Run configs define execution settings and the test files to execute. Environment configurations define the target application URL.
 
+## Unit Tests
+
+The framework includes unit tests for validating its internal components independently of the target application. Currently, these tests focus on `ConfigLoader`, verifying that configuration files are loaded correctly, execution settings are translated into pytest arguments, and invalid configurations are handled appropriately.
+
+Run the unit tests using:
+
+```bash
+uv run pytest tests/unit/ -v
+```
+
 ## Environment Notes
 
 - Python dependencies are managed through uv and locked for reproducibility.
