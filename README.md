@@ -1,4 +1,4 @@
-# Playwright Automation Framework
+# Playwright Test Automation Framework
 
 A modular, cross-browser web test automation framework built with Python, Playwright and pytest. Designed to demonstrate modern QA automation practices, from maintainable test architecture and reliable browser testing to CI/CD integration, cloud execution and test reporting. The project serves both as a practical automation solution and a hands-on exploration of building production-oriented test infrastructure.
 
